@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #0f1115; /* Deep Gray/Blue bg */
+    --foreground: #f3f4f6;
+    
+    --card: #161922; /* Slightly lighter deep gray for cards */
+    --card-foreground: #f3f4f6;
+    
+    --popover: #161922;
+    --popover-foreground: #f3f4f6;
+    
+    --primary: #4ade80; /* Neon Mint */
+    --primary-foreground: #022c22;
+    
+    --secondary: #1f2937;
+    --secondary-foreground: #f3f4f6;
+    
+    --muted: #1f2937;
+    --muted-foreground: #9ca3af;
+    
+    --accent: #1e293b;
+    --accent-foreground: #f8fafc;
+    
+    --destructive: #ef4444;
+    --destructive-foreground: #f8fafc;
+
+    --border: #272c38;
+    --input: #272c38;
+    --ring: #4ade80;
+    
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
